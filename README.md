@@ -1,6 +1,6 @@
 <div align="center">
 
-# Jawad • @Signalman23
+# Jawad
 
 Applied AI engineer. I build inference systems, decision engines, and developer tooling that ship under real constraints.
 
