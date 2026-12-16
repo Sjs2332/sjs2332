@@ -1,6 +1,6 @@
 <div align="center">
 
-# Sayyed Jawad Shah
+# Jawad • @Signalman23
 
 Applied AI engineer. I build inference systems, decision engines, and developer tooling that ship under real constraints.
 
